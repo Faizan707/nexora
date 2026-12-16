@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+**/dist/
+build/
+*.tsbuildinfo
+
+# Prisma generated client
+**/src/generated/prisma/
+
+# Neon local link
+.neon
+**/.neon
+
+# Agent / IDE skill dumps (not app source)
+.agents/
+.claude/
+.cursor/
+.devin/
+.windsurf/
+**/.agents/
+**/.claude/
+**/.cursor/
+**/.devin/
+**/.windsurf/
+**/skills-lock.json
+
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+*.swp
