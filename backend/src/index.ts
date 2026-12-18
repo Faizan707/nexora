@@ -3,6 +3,8 @@ import swaggerUi from "swagger-ui-express";
 import { prisma } from "./lib/prisma";
 import { swaggerSpec } from "./config/swagger";
 import userRouter from "./routes/user";
+import jobRouter from "./routes/job";
+import interviewRouter from "./routes/interview";
 
 const app = express();
 const PORT = process.env.PORT ?? 3000;
@@ -49,6 +51,8 @@ app.get("/db", async (_req, res) => {
 });
 
 app.use("/users", userRouter);
+app.use("/jobs", jobRouter);
+app.use("/interviews", interviewRouter);
 
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
